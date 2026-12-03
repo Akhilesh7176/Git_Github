@@ -17,7 +17,7 @@ And whenever you are changing anything in the file or the folder you can see M a
 To store the code in the git we should write a command such as git commit -m "Message" this stores the code in the git.\
 To see the tree of the git version control like details when is the commit and all\
 git log --all --graph is the command\
-It gives commit hash key usually the code for directly seeing the commit at any point of time because if i belive many changes happen and whenever any website or product gets a bug or a problem to roleout to the previous version they need the exact commit or previous build so that can roll back.\
+It gives commit hash key usually the code for directly seeing the commit at any point of time because if i believe many changes happen and whenever any website or product gets a bug or a problem to roleout to the previous version they need the exact commit or previous build so that can roll back.\
 (HEAD -> main) this is the displayed output So Head is always like at present where is the code and it points to one branch that is main.\
 You can create branches with the command git branch branchname.\
 This creates the branch with a branch name.\
